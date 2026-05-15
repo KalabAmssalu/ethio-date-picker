@@ -1,8 +1,16 @@
 {
-  "name": "ethio-date-picker",
+  "name": "@kalabamssalu/ethio-date-picker",
   "version": "1.0.0",
   "description": "Ethiopian & Gregorian date picker with modal or popover UI, range mode, and time selection",
   "license": "MIT",
+  "author": "kalabamssalu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kalabamssalu/ethio-date-picker.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -31,7 +39,8 @@
     "build": "tsup && npm run build:css",
     "build:css": "tailwindcss -i ./src/styles.css -o ./dist/styles.css --minify",
     "dev": "tsup --watch",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "react": ">=18",

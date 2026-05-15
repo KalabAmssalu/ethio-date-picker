@@ -1,17 +1,19 @@
-# ethio-date-picker
+# @kalabamssalu/ethio-date-picker
 
 React date picker with Ethiopian and Gregorian calendars, optional time selection, range mode, and **modal** or **popover** UI.
+
+> The unscoped name `ethio-date-picker` is already registered on npm by another package. Publish and install using the scoped name below.
 
 ## Install
 
 ```bash
-npm install ethio-date-picker
+npm install @kalabamssalu/ethio-date-picker
 ```
 
 Import styles once in your app:
 
 ```tsx
-import "ethio-date-picker/styles.css";
+import "@kalabamssalu/ethio-date-picker/styles.css";
 ```
 
 Requires **React 18+** and **Tailwind CSS v4** (or include the bundled `styles.css` which ships compiled utilities).
@@ -19,8 +21,8 @@ Requires **React 18+** and **Tailwind CSS v4** (or include the bundled `styles.c
 ## Quick start
 
 ```tsx
-import { EthioDatePicker } from "ethio-date-picker";
-import "ethio-date-picker/styles.css";
+import { EthioDatePicker } from "@kalabamssalu/ethio-date-picker";
+import "@kalabamssalu/ethio-date-picker/styles.css";
 
 export function App() {
   const [date, setDate] = useState<Date>();
@@ -40,7 +42,7 @@ export function App() {
 Wrap your app to set defaults for every picker:
 
 ```tsx
-import { EthioDatePickerProvider } from "ethio-date-picker";
+import { EthioDatePickerProvider } from "@kalabamssalu/ethio-date-picker";
 
 <EthioDatePickerProvider
   config={{
